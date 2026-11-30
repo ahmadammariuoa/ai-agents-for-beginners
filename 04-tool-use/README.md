@@ -335,6 +335,7 @@ Running the app in a secure environment further enhances protection. In enterpri
 ## Sample Codes
 
 - Python: [Agent Framework](./code_samples/04-python-agent-framework.ipynb)
+- Python (local): [Agent Framework with Foundry Local and Qwen](./code_samples/04-python-agent-framework-foundry-local.ipynb)
 - .NET: [Agent Framework](./code_samples/04-dotnet-agent-framework.md)
 
 ## Got More Questions about the Tool Use Design Patterns?
