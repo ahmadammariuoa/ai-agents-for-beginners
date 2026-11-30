@@ -389,6 +389,7 @@ The Microsoft Agent Framework also integrates with Azure services through `Found
 
 - Python: [Agent Framework (Microsoft Foundry)](./code_samples/02-python-agent-framework.ipynb)
 - Python: [Agent Framework (Azure OpenAI Responses API)](./code_samples/02-python-agent-framework-azure-openai.ipynb)
+- Python: [Agent Framework (Foundry Local)](./code_samples/02-python-agent-framework-foundry-local.ipynb)
 - .NET: [Agent Framework](./code_samples/02-dotnet-agent-framework.md)
 
 ## Got More Questions about AI Agent Frameworks?
