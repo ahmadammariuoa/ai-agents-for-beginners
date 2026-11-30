@@ -89,6 +89,7 @@ Imagine you are designing a Travel Agent, here is how you could think about usin
 ## Sample Codes
 
 - Python: [Agent Framework](./code_samples/03-python-agent-framework.ipynb)
+- Python (local Qwen 2.5 0.5B): [Agent Framework with Foundry Local](./code_samples/03-python-agent-framework-foundry-local.ipynb)
 - .NET: [Agent Framework](./code_samples/03-dotnet-agent-framework.md)
 
 
