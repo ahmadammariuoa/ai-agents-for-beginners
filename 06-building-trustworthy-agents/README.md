@@ -196,10 +196,6 @@ Building trustworthy AI agents requires careful design, robust security measures
 
 - [`code_samples/06-system-message-framework.ipynb`](code_samples/06-system-message-framework.ipynb): Step-by-step demonstration of the meta-prompt system-message framework.
 - [`code_samples/06-human-in-the-loop.ipynb`](code_samples/06-human-in-the-loop.ipynb): Pre-action approval gates, risk tiering, and audit logging for trustworthy agents.
-- [`code_samples/06-system-message-framework-foundry-local.ipynb`](code_samples/06-system-message-framework-foundry-local.ipynb): Local Qwen version of the system-message exercise.
-- [`code_samples/06-human-in-the-loop-foundry-local.ipynb`](code_samples/06-human-in-the-loop-foundry-local.ipynb): Local Qwen version of the human-in-the-loop exercise, including simulated gates and audit logging.
-
-The local notebooks use Foundry Local with the Qwen 2.5 0.5B CPU model. They do not require Azure credentials; see each notebook for setup and model limitations.
 
 ### Got More Questions about Building Trustworthy AI Agents?
 
