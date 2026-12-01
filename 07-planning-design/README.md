@@ -221,6 +221,8 @@ What follows is the output from the previous code and you can then use this stru
 ```
 
 An example notebook with the previous code sample is available [here](./code_samples/07-python-agent-framework.ipynb).
+For a local, simulated version using Qwen 2.5 on Foundry Local, see the
+[Foundry Local planning notebook](../output/jupyter-notebook/07-python-agent-framework-foundry-local.ipynb).
 
 ### Iterative Planning
 
